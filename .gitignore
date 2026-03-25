@@ -1,0 +1,7 @@
+build.log
+*.uvgui.*
+*.uvopt
+*.workspace
+*.pdsbak
+Listings/
+Objects/
